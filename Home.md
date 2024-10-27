@@ -15,7 +15,7 @@ npm install @kourosh-alasti/logger
 
 ## Usage
 There are two methods of using this logger in your project:
-1. Using the [default configuration](#default-configuration)
+1. Using the [default configuration](https://github.com/kourosh-alasti/logalot/wiki/Default-Configuration)
 2. Creating a [custom configuration](#custom-configuration)
 
 ## Contributors
